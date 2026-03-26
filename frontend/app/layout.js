@@ -7,8 +7,8 @@ import { Toaster } from "@/components/ui/toaster"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata = {
-  title: "DataVault - Secure File Management",
-  description: "Upload, store, and share your files securely with DataVault",
+  title: "CloudNest - Secure File Management",
+  description: "Upload, store, and share your files securely with CloudNest",
 }
 
 export default function RootLayout({ children }) {

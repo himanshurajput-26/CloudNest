@@ -49,7 +49,7 @@ export default function DashboardLayout({ children }) {
                     onClick={() => setIsMobileNavOpen(false)}
                   >
                     <FileText className="h-6 w-6" />
-                    <span>DataVault</span>
+                    <span>CloudNest</span>
                   </Link>
                 </div>
                 <div className="flex-1 overflow-auto p-4">
@@ -85,7 +85,7 @@ export default function DashboardLayout({ children }) {
           </Sheet>
           <Link href="/" className="flex items-center gap-2 font-semibold transition-opacity hover:opacity-80">
             <FileText className="h-6 w-6" />
-            <span className="hidden md:inline">DataVault</span>
+            <span className="hidden md:inline">CloudNest</span>
           </Link>
         </div>
         {/* <div className="flex items-center gap-3">
